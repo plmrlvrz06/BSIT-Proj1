@@ -1,0 +1,34 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+.glass-nav {
+    background: rgba(255, 240, 245, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+
+.hover-card {
+    transition: all 0.3s ease;
+}
+.hover-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px -10px rgba(255, 105, 180, 0.25);
+}
+
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #fff0f5;
+}
+::-webkit-scrollbar-thumb {
+    background: #ffb6c1;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #ff69b4;
+}
